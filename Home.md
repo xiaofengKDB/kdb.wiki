@@ -22,5 +22,12 @@
       删除，删除未确认订单，所有管理员都有权限删除，删除会记录日志。
       修改，可以修改订单的重量，会自动根据地址计算金额，可以保存订单，保存后可修改，可以确认订单，确认后不可修改，保存或确认后会计算出订单金额，并计入订单表表中，用于前端用户支付
       打印快递单，通过韵达API，获取到快递单号，并调用连接打印机，使用韵达快递默认模板打印快递单
-订单表，order，orderId订单号，wxuserId微信用户ID，senderName寄件人名字，senderPhone寄件人手机号，senderAddressId寄件人地址，senderAddressDetail寄件人详细地址，recipientName收件人名字，recipientPhone收件人手机号，recipientAddressId收件人地址，recipientAddressDetail收件人详细地址，weight重量，amount金额，status订单状态（0 已提交 待收件，1 已收件 待确认，2已确认 待支付，3已支付 完成），handlePerson处理人，isable是否删除
+      订单表，order，orderId订单号，wxuserId微信用户ID，senderName寄件人名字，senderPhone寄件人手机号，senderAddressId寄件人地址，senderAddressDetail寄件人详细地址，recipientName收件人名字，recipientPhone收件人手机号，recipientAddressId收件人地址，recipientAddressDetail收件人详细地址，weight重量，amount金额，status订单状态（0 已提交 待收件，1 已收件 待确认，2已确认 待支付，3已支付 完成），handlePerson处理人，isable是否删除
+### 用户管理，查看微信端注册的用户，并可以修改备注名，手机号，是否可用，以及查看从微信端过来的用户明细信息
+### 账号管理，超级管理员才有权限增删改查管理系统的账号密码，同用户表
+### 地址管理，用来设置省市区街道以及学校的五级联动数据，学校非必选字段
+### 费用模板，快递费模板，各地区之间互相邮寄的首重费用以及续重费用，和快递100的费用模板类似
+### 寄快递，用户打开页面自动获取用户信息，如果用户未注册，则自动注册并登陆，如果用户已注册，则登陆，寄快递页面须选择寄件人地址和收件人地址，可从地址库选择，填完以后会自动预估首重费用并显示续重费用，提交订单，保存订单信息到表中，费用和重量默认首重
+### 我的订单，查看已下订单列表（默认显示五条）,订单列表显示订单号，收件地址，费用，订单状态。点击进入明细，显示明细信息，寄件人信息，收件人信息，重量， 费用，订单状态。
+     在订单列表也买你加一个地址管理入口，进入地址的增删改查
 
